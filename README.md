@@ -1,4 +1,4 @@
-# Exactspace React Technical Assessment
+#  React Technical Assessment
 
 Official technical assessment submission for the **Front End / UI Developer Internship** at **Exactspace Technologies Pvt Ltd, Bangalore**.
 
